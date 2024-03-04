@@ -4,7 +4,9 @@ Here is my **text**
 
 ## Heading 2
 
-Here is my _text_
+Here is a _photo_ 
+
+
 
 ### Heading 3 - Table
 
@@ -14,5 +16,6 @@ Here is my _text_
 | 2|Two|
 | 3|Three|
 
+Mail us!   [TWsample1@gmail.com](mailto:TWsample1@gmail.com)
 
 Welcome to the TW-Class-Sample1 wiki!
