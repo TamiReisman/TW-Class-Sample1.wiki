@@ -4,9 +4,9 @@ Here is my **text**
 
 ## Heading 2
 
-Here is a _photo_ 
+![Here is a _photo_ ](https://github.com/TamiReisman/TW-Class-Sample1/blob/main/cooper-island_2.jpg) 
 
-
+[Here is a photo](https://github.com/TamiReisman/TW-Class-Sample1/blob/main/cooper-island_2.jpg)
 
 ### Heading 3 - Table
 
